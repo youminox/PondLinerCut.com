@@ -15,10 +15,19 @@ export default function Footer() {
               and technical reviews covering 45-mil EPDM, RPE, PVC, geotextile underlayment, and
               watertight seam repair kits.
             </p>
-            <p className="mt-4 text-[11px] text-slate-400">
-              Owned &amp; published by <strong className="text-white">{LEGAL_OWNER.name}</strong> ·{" "}
+            <p className="mt-4 text-xs leading-relaxed text-slate-200">
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-[#6ee7b7] underline decoration-[#34d399]/60 underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
+            </p>
+            <p className="mt-1.5 text-[11px] text-slate-400">
               {LEGAL_OWNER.location} ·{" "}
-              <a href={`mailto:${LEGAL_OWNER.email}`} className="text-[#6ee7b7] underline">
+              <a href={`mailto:${LEGAL_OWNER.email}`} className="text-slate-300 underline hover:text-[#6ee7b7]">
                 {LEGAL_OWNER.email}
               </a>
             </p>
@@ -95,9 +104,8 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-white/10 pt-6 text-[11px] text-slate-400">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Operated by {LEGAL_OWNER.name} (
-            {LEGAL_OWNER.location}). As an Amazon Associate, {SITE_DOMAIN} earns from qualifying
-            purchases on Amazon.com and Amazon.es.
+            © {new Date().getFullYear()} {SITE_DOMAIN} ({LEGAL_OWNER.location}). As an Amazon
+            Associate, {SITE_DOMAIN} earns from qualifying purchases on Amazon.com and Amazon.es.
           </p>
         </div>
       </div>
