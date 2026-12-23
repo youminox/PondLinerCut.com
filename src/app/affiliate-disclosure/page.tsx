@@ -31,8 +31,8 @@ export default function AffiliateDisclosurePage() {
           Amazon.com and Amazon.es.
         </p>
         <p>
-          Every outbound commercial link to Amazon on {SITE_DOMAIN} is clearly marked with{" "}
-          <code>rel=&quot;nofollow sponsored&quot;</code> and opens in a new tab. Clicking an
+          Every outbound commercial link to Amazon on {SITE_DOMAIN} is clearly disclosed as an
+          affiliate link and opens in a new tab. Clicking an
           affiliate link and purchasing a pond liner, geotextile underlayment, seam tape, or repair
           kit never increases your price on Amazon.
         </p>
